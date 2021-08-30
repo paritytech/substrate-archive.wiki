@@ -1,7 +1,7 @@
 List of some queries I've found to be useful.
 
 
-### Get all encoded storage items under a specific prefix
+### Get all encoded storage items under a specific prefix (Example queries for `SystemAccount`)
 ```sql
 -- Query for all storage items under a specific key prefix
 
