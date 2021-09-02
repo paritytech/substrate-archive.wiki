@@ -19,7 +19,7 @@ SELECT encode(storage::bytea, 'hex'), block_num FROM
 ```
 
 
-### Get blocks that have not been executed for storage changes
+### Blocks that have not been executed for storage changes
 ```sql   
 SELECT block_num FROM blocks
 WHERE NOT EXISTS
