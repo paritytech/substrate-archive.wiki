@@ -17,3 +17,12 @@ SELECT encode(storage::bytea, 'hex'), block_num FROM
     ) as z
     ORDER BY block_num;
 ```
+
+
+### Get blocks that have not been executed for storage changes
+```sql   
+SELECT block_num FROM blocks
+WHERE NOT EXISTS
+   (SELECT block_num FROM storage WHERE storage.block_num = blocks.block_num)
+ORDER BY block_num;
+```
