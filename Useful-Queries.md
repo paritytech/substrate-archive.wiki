@@ -27,7 +27,7 @@ WHERE NOT EXISTS
 ORDER BY block_num;
 ```
 
-### Blocks where a runtime upgrade has occured
+### Blocks where a runtime upgrade has occurred
 ```sql
 SELECT DISTINCT ON (spec) spec, block_num
 FROM blocks
