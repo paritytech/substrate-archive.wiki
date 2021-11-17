@@ -31,5 +31,5 @@ ORDER BY block_num;
 ```sql
 SELECT DISTINCT ON (spec) spec, block_num
 FROM blocks
-ORDER BY spec, block_num ASC
+ORDER BY spec, block_num ASC;
 ```
