@@ -26,3 +26,10 @@ WHERE NOT EXISTS
    (SELECT block_num FROM storage WHERE storage.block_num = blocks.block_num)
 ORDER BY block_num;
 ```
+
+### Blocks where a runtime upgrade has occured
+```sql
+SELECT DISTINCT ON (spec) spec, block_num
+FROM blocks
+ORDER BY spec, block_num ASC
+```
