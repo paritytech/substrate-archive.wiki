@@ -12,9 +12,19 @@ The first command removes previous chain data stored locally on your machine, th
 
 # Setting up services external to Substrate Archive
 
-## 1.) Using Docker
+## Using Docker
 
-## 2.) Manual
+Alternatively to installing & running Postgres + RabbitMq manually, if you prefer docker than a docker-compose file starting external services required for Achive is provided at the root of the repository. This Dockerfile exposes:
+
+    Postgres @ port 6432
+    RabbitMq @ port 5672
+    Postgres Management Interface (PgAdmin) @ port 16543
+        user: pgadmin4@pgadmin.org, password: admin
+    RabbitMq Management Interface @ port 15672
+        user: guest, pass: guest
+
+
+## Manually
 
 **Note**
 
