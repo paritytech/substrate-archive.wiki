@@ -14,7 +14,7 @@ The first command removes previous chain data stored locally on your machine, th
 
 ## Using Docker
 
-Alternatively to installing & running Postgres + RabbitMq manually, if you prefer docker than a docker-compose file starting external services required for Achive is provided at the root of the repository. This Dockerfile exposes:
+Alternatively to installing & running Postgres and RabbitMq manually, a [docker-compose](https://github.com/paritytech/substrate-archive/blob/master/docker-compose.yaml) file starting the required external services for Archive is provided [here](https://github.com/paritytech/substrate-archive/blob/master/docker-compose.yaml). This Dockerfile exposes:
 
     Postgres @ port 6432
     RabbitMq @ port 5672
