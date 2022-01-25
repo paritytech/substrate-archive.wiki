@@ -18,11 +18,12 @@ Alternatively to installing & running Postgres and RabbitMq manually, a [docker-
 
     Postgres @ port 6432
     RabbitMq @ port 5672
-    Postgres Management Interface (PgAdmin) @ port 16543
+    Postgres Management Interface (Optional) (PgAdmin) @ port 16543
         user: pgadmin4@pgadmin.org, password: admin
     RabbitMq Management Interface @ port 15672
         user: guest, pass: guest
 
+PgAdmin is a useful web-interface for running queries and checking postgres database statistics. The docker postgres port is non-standard in case of any existing postgres-installations.
 
 ## Manually
 
