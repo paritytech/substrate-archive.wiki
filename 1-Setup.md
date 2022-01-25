@@ -14,7 +14,7 @@ The first command removes previous chain data stored locally on your machine, th
 
 ## Using Docker
 
-Alternatively to installing & running Postgres and RabbitMq manually, a [docker-compose](https://github.com/paritytech/substrate-archive/blob/master/docker-compose.yaml) file starting the required external services for Archive is provided [here](https://github.com/paritytech/substrate-archive/blob/master/docker-compose.yaml). This Dockerfile exposes:
+Alternatively to installing & running Postgres and RabbitMq manually, a [docker-compose](https://docs.docker.com/compose/) file starting the required external services for Archive is provided [here](https://github.com/paritytech/substrate-archive/blob/master/docker-compose.yaml). This Dockerfile exposes:
 
     Postgres @ port 6432
     RabbitMq @ port 5672
@@ -44,6 +44,7 @@ sudo systemctl enable rabbitmq && sudo systemctl start rabbitmq
 Variables that may be defined:
   * `DATABASE_URL` the url to the postgres database. By setting this, the below variables are not required. **No Default**
   * `CHAIN_DATA_DB` path to backend RocksDB database where a substrate node keeps it's files. Example: `/home/alice/.local/share/polkadot/chains/ksmcc3/db/full/`
+  * **note** AMQP URL is not configurable via environment variables -- it needs to be configured via the `Archive` builder or with a toml file. See [#431](https://github.com/paritytech/substrate-archive/issues/431)
 
 Migrations are applied automatically upon running substrate-archive.
 
