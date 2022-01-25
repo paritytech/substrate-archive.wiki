@@ -49,15 +49,27 @@ Variables that may be defined:
 Migrations are applied automatically upon running substrate-archive.
 
 ### Example: Setting Up the Database
+
+The `postgres` user should exist by default on most systems, and comes with the standard `postgres` installation. If it does not exist, you can try creating it:
+
 ```
-# Set the postgres pasword for the user `postgres`
-sudo -u postgres psql -U postgres -d postgres -c "ALTER USER postgres WITH PASSWORD '123';" # we recommend better password security
-sudo -u postgres createdb "polkadot-archive"
-# The resulting database URL would look like this:
-export DATABASE_URL="postgres://postgres:123@localhost/polkadot-archive"
 # Create a postgres user if it does not yet exist
 createuser -s postgres
 ```
+---
+
+#### Creating a database from the command line as `postgres` user
+```
+sudo -u postgres createdb "polkadot-archive"
+```
+The resulting database URL would look like this: **postgres://postgres:123@localhost/polkadot-archive**
+---
+
+**Set the postgres pasword for the user `postgres`**
+```
+sudo -u postgres psql -U postgres -d postgres -c "ALTER USER postgres WITH PASSWORD '123';" # we recommend better password security
+```
+---
 
 #### Compiling without a database
 If you wish to compile `substrate-archive` without a database setup, for instance in order to satisfy a CI setup, make sure to set `SQLX_OFFLINE=true`.
