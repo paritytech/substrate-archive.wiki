@@ -63,6 +63,8 @@ createuser -s postgres
 sudo -u postgres createdb "polkadot-archive"
 ```
 The resulting database URL would look like this: **postgres://postgres:123@localhost/polkadot-archive**
+
+
 ---
 
 **Set the postgres pasword for the user `postgres`**
