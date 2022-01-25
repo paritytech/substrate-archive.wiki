@@ -49,8 +49,6 @@ Variables that may be defined:
 Migrations are applied automatically upon running substrate-archive.
 
 ### Example: Setting Up the Database
-
-**For Example:**
 ```
 # Set the postgres pasword for the user `postgres`
 sudo -u postgres psql -U postgres -d postgres -c "ALTER USER postgres WITH PASSWORD '123';" # we recommend better password security
